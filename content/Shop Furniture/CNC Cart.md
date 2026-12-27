@@ -71,7 +71,7 @@ Print the [[cnc-cart-shop-sheet.pdf|shop sheet]] to mark things off as you go.
 | #9 or #10 × 3 in construction screws | About 40 | Joists, front rail and skids; box of 310 | \$17 | \$2.41 |
 | Wood glue, 16 oz | 1 | 16 oz bottle | \$7.54 | \$7.54 |
 | Medium-strength threadlocker | 1 | Caster bolts; 50 mL bottle | \$14 | \$1.40 |
-| Sandpaper, 120 grit | 3 sheets | Pack of 12 | \$9.99 | \$2.50 |
+| Sandpaper, 120 grit | 3 sheets | Pack of 12 | \$9.49 | \$2.37 |
 | Permanent marker | 1 | For the stock limit; pack of 2 | \$3.97\* | \$1.99\* |
 
 Buy about 10% more screws than you need.
@@ -81,7 +81,7 @@ Buy about 10% more screws than you need.
 | | Cost to buy | Cost used |
 | --- | --- | --- |
 | Lumber | \$185 | \$167 |
-| Hardware | \$177 | \$84 |
+| Hardware | \$176 | \$84 |
 | **Total** | **About \$360** | **About \$250** |
 
 Cost to buy is for full packs, boards and sheets. Cost used is this project's share. Prices are from December 2026 and don't include tax, shipping, tools, or the machines and cases the project holds. Yours will vary.

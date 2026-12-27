@@ -77,7 +77,7 @@ This is a good project for leftovers. Any piece long enough for the cuts below w
 | Red tape or flags, and end caps | 1 set | For stock that hangs out; 66 ft roll of tape; 3D print the end caps (not in the price) | \$3.19 | \$0.32 |
 | Wood glue | About 8 oz | 16 oz bottle | \$7.54 | \$3.77 |
 | Medium-strength threadlocker | 1 | Caster bolts; 50 mL bottle | \$14 | \$1.40 |
-| Sandpaper, 120 grit | 2 sheets | Pack of 12 | \$9.99 | \$1.67 |
+| Sandpaper, 120 grit | 2 sheets | Pack of 12 | \$9.49 | \$1.58 |
 | Permanent marker | 1 | For the load limit; pack of 2 | \$3.97\* | \$1.99\* |
 
 Buy about 10% more screws than you need.

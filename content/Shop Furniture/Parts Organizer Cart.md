@@ -24,7 +24,7 @@ A rolling cabinet with 18 slots for small parts organizer cases, three across an
 | Weight, empty | About 140 lb |
 | Weight limit | 25 lb in each slot, and 300 lb in total |
 | Heavy cases | Bottom two rows only, marked with orange tape |
-| Estimated cost | About \$255 in materials used; about \$425 to buy everything |
+| Estimated cost | About \$255 in materials used; about \$430 to buy everything |
 
 The plans were made for a Husky 10-compartment organizer (17.80 × 11.81 × 3.7 in) and a Stanley organizer (16.8 × 13 × 3.4 in). Other cases may fit, but check them first.
 
@@ -78,14 +78,14 @@ Print the [[parts-organizer-cart-shop-sheet.pdf|shop sheet]] to mark things off 
 | #8 × 1-5/8 in wood screws | About 45 | Back; box of 705 | \$26 | \$1.66 |
 | #8 × 2 in construction screws | About 46 | Base rails; box of 610 | \$26 | \$1.96 |
 | #9 or #10 × 3 in construction screws | About 26 | Crosspieces; box of 310 | \$17 | \$1.42 |
-| #6 × 1 in wood screws | About 27 | Top; pack of 100 | \$6.87\* | \$1.85\* |
+| #6 × 1 in wood screws | About 27 | Top; pack of 300 | \$9.89 | \$0.89 |
 | 1 in brads, 18 gauge | About 80 | Front stops; box of 1,000 | \$11\* | \$0.85\* |
 | Pull handle, 6-1/2 in | 2 | Don't use long screws from the pack; pack of 2 | \$7.59 | \$7.59 |
 | Wood glue, 16 oz | 3 | 16 oz bottle | \$23 | \$23 |
 | Medium-strength threadlocker | 1 | Caster bolts; 50 mL bottle | \$14 | \$1.40 |
-| Orange tape, 1 in | 1 roll | Marks the rows for heavy cases; 36 yd roll | \$7.25\* | \$0.36\* |
+| Orange tape, 1 in | 1 roll | Marks the rows for heavy cases; 44 yd roll | \$6.55 | \$0.33 |
 | Label or stencil | 1 | For the weight limits; 1 in stencil kit | \$5.49\* | \$5.49\* |
-| Sandpaper, 120 grit | 2 sheets | Pack of 12 | \$9.99 | \$1.67 |
+| Sandpaper, 120 grit | 2 sheets | Pack of 12 | \$9.49 | \$1.58 |
 
 The screw counts include about 10% spare.
 
@@ -94,8 +94,8 @@ The screw counts include about 10% spare.
 | | Cost to buy | Cost used |
 | --- | --- | --- |
 | Lumber | \$198 | \$167 |
-| Hardware | \$229 | \$87 |
-| **Total** | **About \$425** | **About \$255** |
+| Hardware | \$230 | \$86 |
+| **Total** | **About \$430** | **About \$255** |
 
 Cost to buy is for full packs, boards and sheets. Cost used is this project's share. Prices are from December 2026 and don't include tax, shipping, tools, or the machines and cases the project holds. Yours will vary.
 

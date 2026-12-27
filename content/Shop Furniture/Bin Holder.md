@@ -71,7 +71,7 @@ If you can't find good 1×2s, rip them from five more 1×4s on a table saw. Cut 
 | Furniture anti-tip strap kit | 1 | Holds the rack to a stud or bench; pack of 12 | \$7.98 | \$0.67 |
 | Wood glue | About 8 oz | 16 oz bottle | \$7.54 | \$3.77 |
 | Shims | 1 pack | For uneven floors; pack of 42 | \$6.64\* | \$3.32\* |
-| Sandpaper, 120 grit | 1 sheet | Pack of 12 | \$9.99 | \$0.83 |
+| Sandpaper, 120 grit | 1 sheet | Pack of 12 | \$9.49 | \$0.79 |
 | HDX 6.5 qt. Mini Storage Bin | 25 | Get one first, to test the fit | not included | not included |
 
 Buy about 10% more screws than you need.

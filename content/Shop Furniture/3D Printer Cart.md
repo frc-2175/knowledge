@@ -71,7 +71,7 @@ Print the [[printer-cart-shop-sheet.pdf|shop sheet]] to mark things off as you g
 | #8 × 1-5/8 in wood screws | About 30 | Trim; box of 705 | \$26 | \$1.22 |
 | Wood glue | About 8 oz | 16 oz bottle | \$7.54 | \$3.77 |
 | Medium-strength threadlocker | 1 | Caster bolts; 50 mL bottle | \$14 | \$1.40 |
-| Sandpaper, 120 grit | 1 sheet | Pack of 12 | \$9.99 | \$0.83 |
+| Sandpaper, 120 grit | 1 sheet | Pack of 12 | \$9.49 | \$0.79 |
 
 Buy about 10% more screws than you need.
 
@@ -80,7 +80,7 @@ Buy about 10% more screws than you need.
 | | Cost to buy | Cost used |
 | --- | --- | --- |
 | Lumber | \$76 | \$52 |
-| Hardware | \$121 | \$30 |
+| Hardware | \$120 | \$30 |
 | **Total for one cart** | **About \$195** | **About \$80** |
 | **Total for two carts** | **About \$235** | **About \$160** |
 

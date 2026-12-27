@@ -75,7 +75,7 @@ Print the [[simple-cart-shop-sheet.pdf|shop sheet]] to mark things off as you go
 | Cam buckle strap, 1 in × 10 ft | 2 | Hold the sand in the tray; pack of 10 | \$16 | \$3.24 |
 | Wood glue | About 8 oz | 16 oz bottle | \$7.54 | \$3.77 |
 | Medium-strength threadlocker | 1 | Caster bolts; 50 mL bottle | \$14 | \$1.40 |
-| Sandpaper, 120 grit | 2 sheets | Pack of 12 | \$9.99 | \$1.67 |
+| Sandpaper, 120 grit | 2 sheets | Pack of 12 | \$9.49 | \$1.58 |
 
 Buy about 10% more screws than you need.
 

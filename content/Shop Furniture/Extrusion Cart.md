@@ -16,11 +16,12 @@ A low rolling cart for 4 ft lengths of aluminum extrusion. It's open at one end 
 | | |
 | --- | --- |
 | Size | 23-3/4 in wide, 36 in long |
-| Height | About 15-1/2 in |
+| Height | About 14-1/8 in |
 | Space inside | 21-1/4 in wide, 35-1/4 in long, 7-3/4 in deep |
-| Weight, empty | About 60 lb |
-| Load limit | 300 lb, strapped down |
+| Weight, empty | About 54 lb |
+| Load limit | 150 lb, strapped down |
 | Overhang | About 13 in of a 4 ft piece hangs out of the open end |
+| Estimated cost | About \$95 in materials used; about \$300 to buy everything |
 
 ## How to build it
 
@@ -30,8 +31,8 @@ A low rolling cart for 4 ft lengths of aluminum extrusion. It's open at one end 
 
 ## Check before you buy or cut
 
-- **Caster rating:** look up the rating of one caster, not the set. Look for at least 250 lb each, because an uneven floor can put about 205 lb on one wheel.
-- **Caster size:** measure the plate, slots and height. The plans use a 2.44 × 3.62 in plate with slots 2-7/8 × 1-3/4 in apart, 4.21 in tall.
+- **Caster rating:** look up the rating of one caster, not the set. Look for at least 150 lb each, because an uneven floor can put about 125 lb on one wheel. A set listed at 450 lb for all four may only be rated about 112 lb each.
+- **Caster size:** measure the plate, slots and height. The plans use a 1.96 × 2.75 in plate with slots 2.04 × 1.38 in apart, 2.87 in tall.
 - **Brake lever:** measure from the center of the plate to the end of the lever. If it's over 5-1/8 in, the lever can swing past the sides of the cart.
 - **Strap:** look for a working load limit of at least 300 lb.
 - **Plywood grain:** the grain on the face has to run up and down on the side linings. The cutting diagram shows how to lay out the sheet.
@@ -51,36 +52,47 @@ Print the [[extrusion-cart-shop-sheet.pdf|shop sheet]] to mark things off as you
 
 This is a good project for leftovers. Any piece long enough for the cuts below will do.
 
-| Item | Qty | Look for |
-| --- | --- | --- |
-| 1×12 × 8 ft | 1 | Flat, with no splits |
-| 2×12 × 4 ft | 1 | No big knots where the casters go |
-| 2×4 × 8 ft | 2 | Straight; only 3 ft of the second is used |
-| 1×4 × 4 ft | 1 | Straight |
-| 1/2 in sanded plywood | 1 | 4 × 4 ft, or half of a 4 × 8 ft sheet |
+| Item | Qty | Look for | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| 1×12 × 8 ft | 1 | Flat, with no splits | \$16\* | \$16\* |
+| 2×12 × 4 ft | 1 | No big knots where the casters go; half of an 8 ft board | \$12 | \$6.24 |
+| 2×4 × 8 ft | 2 | Straight; only 3 ft of the second is used | \$8.50 | \$8.50 |
+| 1×4 × 4 ft | 1 | Straight; half of an 8 ft board | \$4.98 | \$2.49 |
+| 1/2 in sanded plywood | 1 | 4 × 4 ft, or half of a 4 × 8 ft sheet | \$49 | \$25 |
 
 ### Hardware
 
-| Item | Qty | Notes |
-| --- | --- | --- |
-| Swivel plate caster with foot brake, 3 in wheel | 4 | At least 250 lb each |
-| Hex bolt, 1/4-20 × 1-1/2 in, fully threaded | 16 | Heads about 5/32 in high |
-| T-nut, 1/4-20, about 9/16 in barrel | 16 | McMaster-Carr 90975A311 |
-| Split lock washer, 1/4 in | 16 | McMaster-Carr 91102A750 |
-| Flat washer, 1/4 in, 3/4 to 7/8 in wide | 16 | Covers the slots in the caster plate |
-| #9 × 2-1/2 in construction screws | About 50 | Rails, sides and cleats |
-| #8 × 2 in construction screws | 13 | End board and lip |
-| #8 × 1-5/8 in wood screws | 18 | Floor |
-| #8 × 1-1/4 in wood screws | 6 | Corner cleats |
-| Cam buckle strap, 1 in × 10 ft | 1 | No hooks, or hooks that come off |
-| Rope, 1/2 in | 6 ft | Pull handle |
-| Red tape or flags, and end caps | 1 set | For stock that hangs out |
-| Wood glue | About 8 oz | |
-| Medium-strength threadlocker | 1 | Caster bolts |
-| Sandpaper, 120 grit | 2 sheets | |
-| Permanent marker | 1 | For the load limit |
+| Item | Qty | Notes | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| Swivel plate caster with foot brake, 2 in wheel | 4 | At least 150 lb each; set of 4 | \$15 | \$14 |
+| Hex bolt, 1/4-20 × 1-1/2 in, fully threaded | 16 | Heads about 5/32 in high; pack of 50 | \$11 | \$3.64 |
+| T-nut, 1/4-20, about 9/16 in barrel | 16 | McMaster-Carr 90975A311; pack of 50 | \$7.28 | \$2.33 |
+| Split lock washer, 1/4 in | 16 | McMaster-Carr 91102A750; pack of 100 | \$3.37 | \$0.54 |
+| #9 × 2-1/2 in construction screws | About 50 | Rails, sides and cleats; box of 500 | \$23 | \$2.57 |
+| #8 × 2 in construction screws | 13 | End board and lip; box of 610 | \$26 | \$0.64 |
+| #8 × 1-5/8 in wood screws | 18 | Floor; box of 705 | \$26 | \$0.74 |
+| #8 × 1-1/4 in wood screws | 6 | Corner cleats; box of 870 | \$26 | \$0.21 |
+| Cam buckle strap, 1 in × 10 ft | 1 | No hooks, or hooks that come off; pack of 10 | \$16 | \$1.62 |
+| Rope, 1/2 in | 6 ft | Pull handle; 50 ft pack | \$16 | \$1.92 |
+| Red tape or flags, and end caps | 1 set | For stock that hangs out; 66 ft roll of tape; 3D print the end caps (not in the price) | \$3.19 | \$0.32 |
+| Wood glue | About 8 oz | 16 oz bottle | \$7.54 | \$3.77 |
+| Medium-strength threadlocker | 1 | Caster bolts; 50 mL bottle | \$14 | \$1.40 |
+| Sandpaper, 120 grit | 2 sheets | Pack of 12 | \$9.99 | \$1.67 |
+| Permanent marker | 1 | For the load limit; pack of 2 | \$3.97\* | \$1.99\* |
 
 Buy about 10% more screws than you need.
+
+### Estimated cost
+
+| | Cost to buy | Cost used |
+| --- | --- | --- |
+| Lumber | \$91 | \$58 |
+| Hardware | \$209 | \$37 |
+| **Total** | **About \$300** | **About \$95** |
+
+Cost to buy is for full packs, boards and sheets. Cost used is this project's share. Prices are from December 2026 and don't include tax, shipping, tools, or the machines and cases the project holds. Yours will vary. The end caps aren't included.
+
+\*Current store price, not what we paid.
 
 ## Tools
 
@@ -233,7 +245,7 @@ Lay it flat across the open end, flush with the floor's edge. Glue, then drive t
 
 With a helper, turn the cart upside down. Set each plate with its long side across the cart, and point the wheel along the cart so you can reach the bolts.
 
-Put a lock washer on each bolt, then a flat washer against the plate, and a drop of threadlocker on the threads. Start all four bolts by hand, then tighten them evenly. Each bolt should turn at least 7 full turns into its T-nut.
+Put a lock washer and a drop of threadlocker on each bolt. Leave out flat washers, because wide ones can catch the ring the caster turns on. Start all four bolts by hand, then tighten them evenly. Each bolt should turn at least 7 full turns into its T-nut.
 
 ![[extrusion-cart-step-12.png]]
 
@@ -243,7 +255,7 @@ Put a lock washer on each bolt, then a flat washer against the plate, and a drop
 
 Turn each caster through a full circle by hand, with the brake on and then off. It must not touch the bolt heads, and no lever may swing past the cart's sides.
 
-The plans leave only about 1/16 in at the bolt heads. If one rubs, stop and use bolts with lower heads.
+The plans leave only about 1/10 in at the bolt heads. If one rubs, stop and use bolts with lower heads.
 
 ### 14. Tie on the pull rope
 
@@ -255,7 +267,7 @@ Turn the cart upright with a helper. Pass the rope through both holes from outsi
 
 Pass the strap through both side holes and under the base, so it closes over the stock. Keep the buckle on top, not on a side.
 
-Write on both sides: **Max 300 lb. Strap the load. Do not stand on cart. Pull from closed end.**
+Write on both sides: **Max 150 lb. Strap the load. Do not stand or lean on cart. Pull from closed end.**
 
 ### 16. Try it empty, then load it
 
@@ -268,10 +280,10 @@ Write on both sides: **Max 300 lb. Strap the load. Do not stand on cart. Pull fr
 ## Using the cart
 
 - Set both front brakes before you load or unload.
-- Keep to 300 lb, and strap every load.
-- Pull slowly by the rope at the closed end. Use level floors, and get help on ramps and door sills.
+- Keep to 150 lb, and strap every load.
+- Pull slowly by the rope at the closed end. Use smooth, level floors, and get help on ramps and door sills. Small wheels catch on cracks.
 - Watch where the open end swings when you turn.
-- Never stand or sit on the cart.
+- Never stand, sit or lean on the cart or the ends that hang out.
 - Check the caster bolts, strap and rope every so often, and replace a strap or rope that's cut or frayed.
 
 ## More views

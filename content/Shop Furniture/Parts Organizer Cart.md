@@ -24,6 +24,7 @@ A rolling cabinet with 18 slots for small parts organizer cases, three across an
 | Weight, empty | About 140 lb |
 | Weight limit | 25 lb in each slot, and 300 lb in total |
 | Heavy cases | Bottom two rows only, marked with orange tape |
+| Estimated cost | About \$255 in materials used; about \$425 to buy everything |
 
 The plans were made for a Husky 10-compartment organizer (17.80 × 11.81 × 3.7 in) and a Stanley organizer (16.8 × 13 × 3.4 in). Other cases may fit, but check them first.
 
@@ -55,38 +56,50 @@ Print the [[parts-organizer-cart-shop-sheet.pdf|shop sheet]] to mark things off 
 
 ### Lumber
 
-| Item | Qty | Look for |
-| --- | --- | --- |
-| 1×4 × 8 ft | 9 | Straight, dry boards |
-| 2×12 × 4 ft | 1 | Flat, with no big knots near the ends |
-| 2×10 × 10 ft | 1 | Flat, with no big knots near the ends |
-| 1/2 in sanded plywood, 4 × 8 ft | 2 | Flat sheets, 15/32 in thick |
-| Oak outside corner moulding, 3/4 × 3/4 in | 11 ft | One 6 ft piece and one 5 ft piece |
-| Wood strip, 1/4 × 3/4 in × 8 ft | 2 | Any even thickness from 3/16 to 5/16 in |
+| Item | Qty | Look for | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| 1×4 × 8 ft | 9 | Straight, dry boards | \$45 | \$45 |
+| 2×12 × 4 ft | 1 | Flat, with no big knots near the ends; half of an 8 ft board | \$12 | \$6.24 |
+| 2×10 × 10 ft | 1 | Flat, with no big knots near the ends | \$14 | \$14 |
+| 1/2 in sanded plywood, 4 × 8 ft | 2 | Flat sheets, 15/32 in thick | \$99 | \$74 |
+| Oak outside corner moulding, 3/4 × 3/4 in | 11 ft | One 6 ft piece and one 5 ft piece; sold by the foot | \$16 | \$16 |
+| Wood strip, 1/4 × 3/4 in × 8 ft | 2 | Any even thickness from 3/16 to 5/16 in | \$11\* | \$11\* |
 
 ### Hardware
 
-| Item | Qty | Notes |
-| --- | --- | --- |
-| Swivel plate caster with foot brake, 3 in wheel | 4 | At least 250 lb each |
-| Hex bolt, 1/4-20 × 3-1/2 in | 16 | Threaded for at least 1 in; heads about 5/32 in high |
-| T-nut, 1/4-20, about 9/16 in barrel | 16 | McMaster-Carr 90975A311 |
-| Split lock washer, 1/4 in | 16 | McMaster-Carr 91102A750 |
-| Flat washer, 1/4 in, 3/4 to 7/8 in wide | 16 | Covers the slots in the caster plate |
-| #8 × 1-1/4 in wood screws | About 195 | Runners, crosspiece layers and handles |
-| #8 × 1-5/8 in wood screws | About 45 | Back |
-| #8 × 2 in construction screws | About 46 | Base rails |
-| #9 or #10 × 3 in construction screws | About 26 | Crosspieces |
-| #6 × 1 in wood screws | About 27 | Top |
-| 1 in brads, 18 gauge | About 80 | Front stops |
-| Pull handle, 6-1/2 in | 2 | Don't use long screws from the pack |
-| Wood glue, 16 oz | 3 | |
-| Medium-strength threadlocker | 1 | Caster bolts |
-| Orange tape, 1 in | 1 roll | Marks the rows for heavy cases |
-| Label or stencil | 1 | For the weight limits |
-| Sandpaper, 120 grit | 2 sheets | |
+| Item | Qty | Notes | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| Swivel plate caster with foot brake, 3 in wheel | 4 | At least 250 lb each; set of 4 | \$22\* | \$22\* |
+| Hex bolt, 1/4-20 × 3-1/2 in | 16 | Threaded for at least 1 in; heads about 5/32 in high; pack of 25 | \$12 | \$7.66 |
+| T-nut, 1/4-20, about 9/16 in barrel | 16 | McMaster-Carr 90975A311; pack of 50 | \$7.28 | \$2.33 |
+| Split lock washer, 1/4 in | 16 | McMaster-Carr 91102A750; pack of 100 | \$3.37 | \$0.54 |
+| Flat washer, 1/4 in, 3/4 to 7/8 in wide | 16 | Covers the slots in the caster plate; pack of 50 | \$4.65 | \$1.49 |
+| #8 × 1-1/4 in wood screws | About 210 | Runners, crosspiece layers and handles; box of 870 | \$26 | \$6.27 |
+| #8 × 1-5/8 in wood screws | About 45 | Back; box of 705 | \$26 | \$1.66 |
+| #8 × 2 in construction screws | About 46 | Base rails; box of 610 | \$26 | \$1.96 |
+| #9 or #10 × 3 in construction screws | About 26 | Crosspieces; box of 310 | \$17 | \$1.42 |
+| #6 × 1 in wood screws | About 27 | Top; pack of 100 | \$6.87\* | \$1.85\* |
+| 1 in brads, 18 gauge | About 80 | Front stops; box of 1,000 | \$11\* | \$0.85\* |
+| Pull handle, 6-1/2 in | 2 | Don't use long screws from the pack; pack of 2 | \$7.59 | \$7.59 |
+| Wood glue, 16 oz | 3 | 16 oz bottle | \$23 | \$23 |
+| Medium-strength threadlocker | 1 | Caster bolts; 50 mL bottle | \$14 | \$1.40 |
+| Orange tape, 1 in | 1 roll | Marks the rows for heavy cases; 36 yd roll | \$7.25\* | \$0.36\* |
+| Label or stencil | 1 | For the weight limits; 1 in stencil kit | \$5.49\* | \$5.49\* |
+| Sandpaper, 120 grit | 2 sheets | Pack of 12 | \$9.99 | \$1.67 |
 
 The screw counts include about 10% spare.
+
+### Estimated cost
+
+| | Cost to buy | Cost used |
+| --- | --- | --- |
+| Lumber | \$198 | \$167 |
+| Hardware | \$229 | \$87 |
+| **Total** | **About \$425** | **About \$255** |
+
+Cost to buy is for full packs, boards and sheets. Cost used is this project's share. Prices are from December 2026 and don't include tax, shipping, tools, or the machines and cases the project holds. Yours will vary.
+
+\*Current store price, not what we paid.
 
 ## Tools
 
@@ -191,27 +204,35 @@ Cut two spacers 4-1/2 in high from scrap, to keep the gaps even.
 
 ![[parts-organizer-cart-panel-lines.png]]
 
-### 5. Fix the runners to one panel
+### 5. Fit the front stops to the loose runners
 
-Glue the edge of each runner and clamp it on its line, flush at the front and back. From the other side of the panel, drive four 1-1/4 in screws into each runner, 3/8 in above the line, at 2, 7, 12 and 17 in from the front. Sink the heads flush.
+Do this at the bench, before the runners go on the panels. Afterward there's only about 4 in above each stop, which is too tight to drill or hammer.
 
-On the two panels that will be the outside ends of the cabinet, put the **top** runner's screws at 2, 5, 14 and 17 in instead. That keeps them clear of the handle screws.
+Each panel has seven runners, and all but the top one get a stop. Start with six for a left panel and six for a right panel, and make the rest after the test in step 7. You need 18 of each in all.
 
-![[parts-organizer-cart-step-05.png]]
+Mark the edge of each runner that goes against its panel. Looking at the front of the cart, that's the left edge for a left panel and the right edge for a right panel. Lay the first stop out dry.
 
-### 6. Fit the front stops
+Glue a 1/4 in strip on the runner, flush with its front end and its free edge, so 1/4 in of runner shows along the panel edge. Glue the moulding over it, with one leg lying back on the strip and the other hanging down over the runner's front.
 
-Do this on the lower six runners. The top runner gets none. Lay the first one out dry.
-
-Glue a 1/4 in strip on the runner, flush with its front end and its free edge, so 1/4 in of runner shows beside the panel. Glue the moulding over it, with one leg lying back on the strip and the other hanging down over the runner's front.
-
-Drill two 3/64 in pilot holes down through the moulding and strip, 1/4 in behind the runner's front end and 3/4 in from each end of the moulding. Tap in 1 in brads. The stop should stand 7/16 to 9/16 in above the runner.
+Drill two 3/64 in pilot holes down through the moulding and strip, 1/4 in behind the runner's front end and 3/4 in from each end of the moulding. Tap in 1 in brads. The stop should stand 7/16 to 9/16 in above the runner. Let the glue dry.
 
 ![[parts-organizer-cart-front-stop.png]]
 
-![[parts-organizer-cart-front-stop-close-up.png]]
+Left: a runner for a left panel. Right: one for a right panel.
+
+![[parts-organizer-cart-step-05.png]]
+
+### 6. Fix the runners to one panel
+
+Use the six runners with stops on the lower lines and the plain one at the top. Check that the stops face up and sit at the front, with the 1/4 in gap against the panel.
+
+Glue the edge of each runner and clamp it on its line, flush at the front and back. The moulding sticks out 1/4 in past the front of the panel. From the other side of the panel, drive four 1-1/4 in screws into each runner, 3/8 in above the line, at 2, 7, 12 and 17 in from the front. Sink the heads flush.
+
+On the two panels that will be the outside ends of the cabinet, put the **top** runner's screws at 2, 5, 14 and 17 in instead. That keeps them clear of the handle screws.
 
 ![[parts-organizer-cart-step-06.png]]
+
+![[parts-organizer-cart-front-stop-close-up.png]]
 
 ### 7. Test a pair, then make the rest
 

@@ -21,6 +21,7 @@ A heavy, low rolling cart with a plain 48 × 36 in top, for a benchtop drill pre
 | Weight, loaded | Up to about 700 lb, with both machines, the sand, stock and someone leaning on it |
 | Planned for | A drill press of about 150 lb and a sander of about 100 lb |
 | Sand in the tray | 100 lb |
+| Estimated cost | About \$210 in materials used; about \$320 to buy everything |
 
 The plans were sized around a Jet JDP-15B drill press and a Jet JSG-96 sander. Other machines of about the same size and weight may fit, but check them first.
 
@@ -51,32 +52,44 @@ Print the [[simple-cart-shop-sheet.pdf|shop sheet]] to mark things off as you go
 
 ### Lumber
 
-| Item | Qty | Look for |
-| --- | --- | --- |
-| 2×4 × 8 ft | 3 | Straight, dry boards |
-| 2×6 × 8 ft | 1 | Straight, with no big knots near the middle |
-| 2×12 × 8 ft | 3 | Flat, with no big knots |
-| 3/4 in sanded plywood, 4 × 8 ft | 1 | A flat sheet with clean edges |
+| Item | Qty | Look for | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| 2×4 × 8 ft | 3 | Straight, dry boards | \$13 | \$13 |
+| 2×6 × 8 ft | 1 | Straight, with no big knots near the middle | \$6.48 | \$6.48 |
+| 2×12 × 8 ft | 3 | Flat, with no big knots | \$37 | \$37 |
+| 3/4 in sanded plywood, 4 × 8 ft | 1 | A flat sheet with clean edges | \$70 | \$70 |
 
 ### Hardware
 
-| Item | Qty | Notes |
-| --- | --- | --- |
-| Retractable leveling caster, 2.87 in square plate, 3.35 in tall | 4 | At least 350 lb each |
-| Hex bolt, 1/4-20 × 1-1/2 in, fully threaded | 16 | Heads about 5/32 in high |
-| T-nut, 1/4-20, about 9/16 in barrel | 16 | McMaster-Carr 90975A311 |
-| Split lock washer, 1/4 in | 16 | McMaster-Carr 91102A750 |
-| #8 × 2 in construction screws | About 100 | All the plywood |
-| #9 × 2-1/2 in construction screws | About 42 | Rails and tray |
-| #9 or #10 × 3 in construction screws | About 24 | Legs and planks |
-| Bolts, large washers and lock nuts for the machines | 1 set per base hole | Length: base thickness plus 3 in |
-| Sand, 50 lb bag | 2 | Strong, sealed bags or tube sand |
-| Cam buckle strap, 1 in × 10 ft | 2 | Hold the sand in the tray |
-| Wood glue | About 8 oz | |
-| Medium-strength threadlocker | 1 | Caster bolts |
-| Sandpaper, 120 grit | 2 sheets | |
+| Item | Qty | Notes | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| Retractable leveling caster, 2.87 in square plate, 3.35 in tall | 4 | At least 350 lb each; set of 4 | \$47 | \$47 |
+| Hex bolt, 1/4-20 × 1-1/2 in, fully threaded | 16 | Heads about 5/32 in high; pack of 50 | \$11 | \$3.64 |
+| T-nut, 1/4-20, about 9/16 in barrel | 16 | McMaster-Carr 90975A311; pack of 50 | \$7.28 | \$2.33 |
+| Split lock washer, 1/4 in | 16 | McMaster-Carr 91102A750; pack of 100 | \$3.37 | \$0.54 |
+| #8 × 2 in construction screws | About 100 | All the plywood; box of 610 | \$26 | \$4.69 |
+| #9 × 2-1/2 in construction screws | About 42 | Rails and tray; box of 500 | \$23 | \$2.20 |
+| #9 or #10 × 3 in construction screws | About 24 | Legs and planks; box of 310 | \$17 | \$1.48 |
+| Bolts, large washers and lock nuts for the machines | 1 set per base hole | Length: base thickness plus 3 in; not in the total | price needed | price needed |
+| Sand, 50 lb bag | 2 | Strong, sealed bags or tube sand | \$9.70\* | \$9.70\* |
+| Cam buckle strap, 1 in × 10 ft | 2 | Hold the sand in the tray; pack of 10 | \$16 | \$3.24 |
+| Wood glue | About 8 oz | 16 oz bottle | \$7.54 | \$3.77 |
+| Medium-strength threadlocker | 1 | Caster bolts; 50 mL bottle | \$14 | \$1.40 |
+| Sandpaper, 120 grit | 2 sheets | Pack of 12 | \$9.99 | \$1.67 |
 
 Buy about 10% more screws than you need.
+
+### Estimated cost
+
+| | Cost to buy | Cost used |
+| --- | --- | --- |
+| Lumber | \$126 | \$126 |
+| Hardware | \$193 | \$82 |
+| **Total** | **About \$320** | **About \$210** |
+
+Cost to buy is for full packs, boards and sheets. Cost used is this project's share. Prices are from December 2026 and don't include tax, shipping, tools, or the machines and cases the project holds. Yours will vary. The machine bolts aren't included.
+
+\*Current store price, not what we paid.
 
 ## Tools
 

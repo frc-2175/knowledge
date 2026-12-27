@@ -24,6 +24,7 @@ It's made for the [HDX 6.5 qt. Mini Storage Bin](https://www.homedepot.com/p/HDX
 | Between legs | 8-5/8 in |
 | Between runners | 7-1/8 in |
 | Runner to runner, up and down | 6-3/4 in |
+| Estimated cost | About \$90 in materials used; about \$155 to buy everything |
 
 ## How to build it
 
@@ -54,26 +55,38 @@ Print the [[bin-holder-shop-sheet.pdf|shop sheet]] to mark things off as you go.
 
 ### Lumber
 
-| Item | Qty | Look for |
-| --- | --- | --- |
-| 1×4 × 8 ft | 9 | Straight, dry boards |
-| 1×2 × 8 ft | 10 | Straight, with no big knots |
+| Item | Qty | Look for | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| 1×4 × 8 ft | 9 | Straight, dry boards | \$45 | \$45 |
+| 1×2 × 8 ft | 10 | Straight, with no big knots | \$26 | \$26 |
 
 If you can't find good 1×2s, rip them from five more 1×4s on a table saw. Cut two 1-1/2 in strips from each board. Don't split a board down the middle, because the halves come out too wide.
 
 ### Hardware
 
-| Item | Qty | Notes |
-| --- | --- | --- |
-| #8 × 1-1/4 in wood screws | About 230 | Runners, end caps and feet |
-| #8 × 1-5/8 in wood screws | About 100 | Long rails and back rails |
-| Furniture anti-tip strap kit | 1 | Holds the rack to a stud or bench |
-| Wood glue | About 8 oz | |
-| Shims | 1 pack | For uneven floors |
-| Sandpaper, 120 grit | 1 sheet | |
-| HDX 6.5 qt. Mini Storage Bin | 25 | Get one first, to test the fit |
+| Item | Qty | Notes | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| #8 × 1-1/4 in wood screws | About 230 | Runners, end caps and feet; box of 870 | \$26 | \$7.56 |
+| #8 × 1-5/8 in wood screws | About 100 | Long rails and back rails; box of 705 | \$26 | \$4.06 |
+| Furniture anti-tip strap kit | 1 | Holds the rack to a stud or bench; pack of 12 | \$7.98 | \$0.67 |
+| Wood glue | About 8 oz | 16 oz bottle | \$7.54 | \$3.77 |
+| Shims | 1 pack | For uneven floors; pack of 42 | \$6.64\* | \$3.32\* |
+| Sandpaper, 120 grit | 1 sheet | Pack of 12 | \$9.99 | \$0.83 |
+| HDX 6.5 qt. Mini Storage Bin | 25 | Get one first, to test the fit | not included | not included |
 
 Buy about 10% more screws than you need.
+
+### Estimated cost
+
+| | Cost to buy | Cost used |
+| --- | --- | --- |
+| Lumber | \$71 | \$71 |
+| Hardware | \$84 | \$20 |
+| **Total** | **About \$155** | **About \$90** |
+
+Cost to buy is for full packs, boards and sheets. Cost used is this project's share. Prices are from December 2026 and don't include tax, shipping, tools, or the machines and cases the project holds. Yours will vary.
+
+\*Current store price, not what we paid.
 
 ## Tools
 

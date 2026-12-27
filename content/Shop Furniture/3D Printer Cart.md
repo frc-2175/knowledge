@@ -16,11 +16,12 @@ A rolling cart with two shelves, for one 3D printer on top and one below. Both s
 | | |
 | --- | --- |
 | Size | 24-1/2 in wide, 27 in deep |
-| Height | About 38-1/2 in, with the top shelf 37 in off the floor |
+| Height | About 37-1/4 in, with the top shelf 35-3/4 in off the floor |
 | Each shelf | 23 in wide, 25-1/2 in deep, inside a 1-1/2 in raised edge |
 | Bottom shelf opening | 21-1/2 in wide between the legs, 27-3/8 in high |
-| Weight, empty | About 47 lb |
+| Weight, empty | About 43 lb |
 | Planned for | Two printers of about 45 lb each |
+| Estimated cost | About \$80 in materials used; about \$195 to buy everything |
 
 The plans were made for pairs of Dremel DigiLab 3D40 or 3D45 printers. Other printers may fit, but check them first.
 
@@ -35,7 +36,7 @@ The plans were made for pairs of Dremel DigiLab 3D40 or 3D45 printers. Other pri
 - **Printer size:** measure each printer, with room for its door, lid, spool and cables. The bottom one has to fit through an opening 21-1/2 in wide and 27-3/8 in high.
 - **Printer weight:** the plans allow for about 45 lb each. If yours are much heavier or taller, have someone qualified check the plans again.
 - **Caster rating:** look up the rating of one caster, not the set. Look for at least 100 lb each.
-- **Caster size:** measure the plate, slots and height. The plans use a 2.44 × 3.62 in plate with slots 2-7/8 × 1-3/4 in apart, 4.21 in tall.
+- **Caster size:** measure the plate, slots and height. The plans use a 1.96 × 2.75 in plate with slots 2.04 × 1.38 in apart, 2.87 in tall.
 - **Board sizes:** 2×4s should measure 1-1/2 × 3-1/2 in, 1×4s 3/4 × 3-1/2 in, and 1×2s 3/4 × 1-1/2 in. Plywood sold as 1/2 in is often 1/32 in thinner, which is fine here.
 
 If any of these don't match, change the plans before you cut.
@@ -51,29 +52,39 @@ Print the [[printer-cart-shop-sheet.pdf|shop sheet]] to mark things off as you g
 
 ### Lumber
 
-| Item | Qty | Look for |
-| --- | --- | --- |
-| 2×4 × 8 ft | 1 | Straight and dry |
-| 1×4 × 8 ft | 4 | Straight, with no big knots |
-| 1×2 × 8 ft | 1 | Straight |
-| 1/2 in sanded plywood, 4 × 8 ft | 1 | Flat; one sheet is enough for two carts |
+| Item | Qty | Look for | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| 2×4 × 8 ft | 1 | Straight and dry | \$4.25 | \$4.25 |
+| 1×4 × 8 ft | 4 | Straight, with no big knots | \$20 | \$20 |
+| 1×2 × 8 ft | 1 | Straight | \$2.62 | \$2.62 |
+| 1/2 in sanded plywood, 4 × 8 ft | 1 | Flat; one sheet is enough for two carts | \$49 | \$25 |
 
 ### Hardware
 
-| Item | Qty | Notes |
-| --- | --- | --- |
-| Swivel plate caster with foot brake, 3 in wheel | 4 | At least 100 lb each |
-| Hex bolt, 1/4-20 × 1-1/2 in, fully threaded | 16 | Heads about 5/32 in high |
-| T-nut, 1/4-20, about 9/16 in barrel | 16 | McMaster-Carr 90975A311 |
-| Split lock washer, 1/4 in | 16 | McMaster-Carr 91102A750 |
-| Flat washer, 1/4 in, 3/4 to 7/8 in wide | 16 | Covers the slots in the caster plate |
-| #8 × 1-1/4 in wood screws | About 75 | Shelves, legs, back and shelf rails |
-| #8 × 1-5/8 in wood screws | About 30 | Trim |
-| Wood glue | About 8 oz | |
-| Medium-strength threadlocker | 1 | Caster bolts |
-| Sandpaper, 120 grit | 1 sheet | |
+| Item | Qty | Notes | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| Swivel plate caster with foot brake, 2 in wheel | 4 | At least 100 lb each; set of 4 | \$15 | \$14 |
+| Hex bolt, 1/4-20 × 1-1/2 in, fully threaded | 16 | Heads about 5/32 in high; pack of 50 | \$11 | \$3.64 |
+| T-nut, 1/4-20, about 9/16 in barrel | 16 | McMaster-Carr 90975A311; pack of 50 | \$7.28 | \$2.33 |
+| Split lock washer, 1/4 in | 16 | McMaster-Carr 91102A750; pack of 100 | \$3.37 | \$0.54 |
+| #8 × 1-1/4 in wood screws | About 75 | Shelves, legs, back and shelf rails; box of 870 | \$26 | \$2.48 |
+| #8 × 1-5/8 in wood screws | About 30 | Trim; box of 705 | \$26 | \$1.22 |
+| Wood glue | About 8 oz | 16 oz bottle | \$7.54 | \$3.77 |
+| Medium-strength threadlocker | 1 | Caster bolts; 50 mL bottle | \$14 | \$1.40 |
+| Sandpaper, 120 grit | 1 sheet | Pack of 12 | \$9.99 | \$0.83 |
 
 Buy about 10% more screws than you need.
+
+### Estimated cost
+
+| | Cost to buy | Cost used |
+| --- | --- | --- |
+| Lumber | \$76 | \$52 |
+| Hardware | \$121 | \$30 |
+| **Total for one cart** | **About \$195** | **About \$80** |
+| **Total for two carts** | **About \$235** | **About \$160** |
+
+Cost to buy is for full packs, boards and sheets. Cost used is this project's share. Prices are from December 2026 and don't include tax, shipping, tools, or the machines and cases the project holds. Yours will vary. One sheet of plywood covers two carts.
 
 ## Tools
 
@@ -175,9 +186,9 @@ Glue a 27 in trim board to each side, covering the ends of the end trim. Drive f
 
 ### 7. Bolt on the casters
 
-Turn the base upside down on a bench. Put a lock washer on each bolt, then a flat washer against the plate, and a drop of threadlocker on the threads. Start all four bolts by hand, then tighten them evenly.
+Turn the base upside down on a bench. Put a lock washer and a drop of threadlocker on each bolt. Leave out flat washers, because wide ones can catch the ring the caster turns on. Start all four bolts by hand, then tighten them evenly.
 
-Turn every caster through a full circle, with the brake on and then off. If anything rubs a bolt head, stop and use bolts with lower heads.
+Turn every caster through a full circle, with the brake on and then off. The plans leave only about 1/10 in at the bolt heads. If one rubs, stop and use bolts with lower heads.
 
 ![[printer-cart-step-07.png]]
 
@@ -246,7 +257,7 @@ Follow each printer's manual for power and for the space it needs around it. Run
 
 - When it's parked, keep the wheels turned outward and all four brakes on.
 - Keep at least 30 lb on the bottom shelf whenever there's a printer on top. If the bottom printer is away, use something heavy such as filament spools.
-- To move the cart, unplug everything and take the top printer off, or have two people walk it slowly. Push at the top shelf, never on a printer.
+- To move the cart, unplug everything and take the top printer off, or have two people walk it slowly. Push at the top shelf, never on a printer. Small wheels catch on cracks, cords and door sills, so lift them over.
 - Check the caster bolts and brakes every so often, because vibration can loosen them.
 
 ## More views

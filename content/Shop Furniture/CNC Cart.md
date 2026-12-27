@@ -22,6 +22,7 @@ A rolling workbench for an Omio X8 CNC router, built from 2×4s, a 2×10 and two
 | Sheet stock limit | 125 lb |
 | Control box space | 15-1/2 in wide, 30 in deep, 9-1/2 in high |
 | Control box shelf height | 22-1/4 in off the floor |
+| Estimated cost | About \$250 in materials used; about \$360 to buy everything |
 
 ## How to build it
 
@@ -50,30 +51,42 @@ Print the [[cnc-cart-shop-sheet.pdf|shop sheet]] to mark things off as you go.
 
 ### Lumber
 
-| Item | Qty | Look for |
-| --- | --- | --- |
-| 2×4 × 8 ft | 8 | Straight, dry boards |
-| 2×10 × 8 ft | 1 | Flat, with no big knots near the ends |
-| 3/4 in sanded plywood, 4 × 8 ft | 2 | Flat sheets with clean edges |
+| Item | Qty | Look for | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| 2×4 × 8 ft | 8 | Straight, dry boards | \$34 | \$34 |
+| 2×10 × 8 ft | 1 | Flat, with no big knots near the ends | \$11 | \$11 |
+| 3/4 in sanded plywood, 4 × 8 ft | 2 | Flat sheets with clean edges | \$139 | \$122 |
 
 ### Hardware
 
-| Item | Qty | Notes |
-| --- | --- | --- |
-| Retractable leveling caster, 2.87 in square plate, 3.35 in tall | 4 | At least 300 lb each |
-| Hex bolt, 1/4-20 × 2-1/2 in, fully threaded | 16 | McMaster-Carr 92865A552 |
-| T-nut, 1/4-20, about 9/16 in barrel | 16 | McMaster-Carr 90975A311 |
-| Split lock washer, 1/4 in | 16 | McMaster-Carr 91102A750 |
-| Steel corner brace, 1-1/2 in | 4 | Use screws 5/8 in or shorter |
-| #8 × 2 in construction screws | About 155 | Plywood and stop blocks |
-| #9 × 2-1/2 in construction screws | About 54 | Joins the 2×4 layers |
-| #9 or #10 × 3 in construction screws | About 40 | Joists, front rail and skids |
-| Wood glue, 16 oz | 1 | |
-| Medium-strength threadlocker | 1 | Caster bolts |
-| Sandpaper, 120 grit | 3 sheets | |
-| Permanent marker | 1 | For the stock limit |
+| Item | Qty | Notes | Cost to buy | Cost used |
+| --- | --- | --- | --- | --- |
+| Retractable leveling caster, 2.87 in square plate, 3.35 in tall | 4 | At least 300 lb each; set of 4 | \$47 | \$47 |
+| Hex bolt, 1/4-20 × 2-1/2 in, fully threaded | 16 | McMaster-Carr 92865A552; pack of 25 | \$9.48 | \$6.07 |
+| T-nut, 1/4-20, about 9/16 in barrel | 16 | McMaster-Carr 90975A311; pack of 50 | \$7.28 | \$2.33 |
+| Split lock washer, 1/4 in | 16 | McMaster-Carr 91102A750; pack of 100 | \$3.37 | \$0.54 |
+| Steel corner brace, 1-1/2 in | 4 | Use screws 5/8 in or shorter; pack of 20 | \$7.39 | \$1.48 |
+| #8 × 2 in construction screws | About 155 | Plywood and stop blocks; box of 610 | \$26 | \$7.29 |
+| #9 × 2-1/2 in construction screws | About 54 | Joins the 2×4 layers; box of 500 | \$23 | \$2.81 |
+| #9 or #10 × 3 in construction screws | About 40 | Joists, front rail and skids; box of 310 | \$17 | \$2.41 |
+| Wood glue, 16 oz | 1 | 16 oz bottle | \$7.54 | \$7.54 |
+| Medium-strength threadlocker | 1 | Caster bolts; 50 mL bottle | \$14 | \$1.40 |
+| Sandpaper, 120 grit | 3 sheets | Pack of 12 | \$9.99 | \$2.50 |
+| Permanent marker | 1 | For the stock limit; pack of 2 | \$3.97\* | \$1.99\* |
 
 Buy about 10% more screws than you need.
+
+### Estimated cost
+
+| | Cost to buy | Cost used |
+| --- | --- | --- |
+| Lumber | \$185 | \$167 |
+| Hardware | \$177 | \$84 |
+| **Total** | **About \$360** | **About \$250** |
+
+Cost to buy is for full packs, boards and sheets. Cost used is this project's share. Prices are from December 2026 and don't include tax, shipping, tools, or the machines and cases the project holds. Yours will vary.
+
+\*Current store price, not what we paid.
 
 ## Tools
 

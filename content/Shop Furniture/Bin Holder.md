@@ -35,6 +35,7 @@ It's made for the [HDX 6.5 qt. Mini Storage Bin](https://www.homedepot.com/p/HDX
 
 - **Bin size:** measure a real bin with its lid on. The plans use a bin 12-13/16 in long, 8-1/32 in wide at the rim and 6-1/4 in tall.
 - **Below the rim:** the bin should be no more than about 6-3/4 in wide and 4-3/4 in deep under its rim, or it won't fit between the runners.
+- **Slot test:** before you cut all 50 runners, mock up one slot, load a bin, and push it hard to one side. The rim must not be able to drop off either runner. See [[#Test one slot first]].
 - **Board sizes:** 1×4s should measure 3/4 × 3-1/2 in, and 1×2s 3/4 × 1-1/2 in.
 - **Where it will stand:** you need a wall stud or a heavy bench behind it to strap it to.
 
@@ -64,10 +65,11 @@ If you can't find good 1×2s, rip them from five more 1×4s on a table saw. Cut 
 
 | Item | Qty | Notes |
 | --- | --- | --- |
-| #8 × 1-1/4 in wood screws | About 220 | Runners and end caps |
+| #8 × 1-1/4 in wood screws | About 230 | Runners, end caps and feet |
 | #8 × 1-5/8 in wood screws | About 100 | Long rails and back rails |
 | Furniture anti-tip strap kit | 1 | Holds the rack to a stud or bench |
 | Wood glue | About 8 oz | |
+| Shims | 1 pack | For uneven floors |
 | Sandpaper, 120 grit | 1 sheet | |
 | HDX 6.5 qt. Mini Storage Bin | 25 | Get one first, to test the fit |
 
@@ -98,13 +100,26 @@ Buy about 10% more screws than you need.
 
 | Boards | Cut each one into |
 | --- | --- |
-| 6 | One at 47-5/8 in, one at 33-3/4 in |
+| 2 | One at 47-5/8 in, one at 33-3/4 in, one at 13-9/16 in |
+| 4 | One at 47-5/8 in, one at 33-3/4 in |
 | 2 | Two at 33-3/4 in, two at 13-9/16 in |
 | 1 | Two at 33-3/4 in |
 
-The second layout leaves only about 1 in to spare, so don't trim much off the end.
+The layouts with 13-9/16 in pieces leave only about 5/8 to 1 in to spare, so don't trim much off the ends.
+
+### Test one slot first
+
+Cut the legs and just two runners. Stand two legs with 8-5/8 in between them, and clamp a runner level on the inside of each one, the way they'll sit in the holder. Clamp the legs to a bench so they can't spread.
+
+Hang a bin on the runners, filled as heavily as you plan to use it. Push it hard to one side, then the other, and jiggle it. Do the same at the front and back.
+
+The rim must not be able to drop off either runner. When a bin is pushed against a leg, as little as 5/32 in of rim may be left on the other runner, so a small error matters. If the rim drops or barely catches, stop. Have the spacing changed before you cut anything else.
+
+![[bin-holder-slot-test.png]]
 
 ### Cutting the 1×2s
+
+Count the two runners from the slot test as part of the 50.
 
 | Boards | Cut each one into |
 | --- | --- |
@@ -121,7 +136,7 @@ The 12 legs must match, and so must the 50 runners. Stack them and check that th
 | Leg | 1×4 | 33-3/4 in | 12 |
 | Long rail | 1×4 | 47-5/8 in | 4 |
 | Wide back rail | 1×4 | 47-5/8 in | 2 |
-| End cap | 1×4 | 13-9/16 in | 4 |
+| End cap or foot | 1×4 | 13-9/16 in | 6 |
 | Bin runner | 1×2 | 12-13/16 in | 50 |
 | Slim back rail | 1×2 | 47-5/8 in | 4 |
 
@@ -186,11 +201,18 @@ These stop the bins at the back. Put one just above each of the lower four rows 
 
 ![[bin-holder-step-08.png]]
 
-### 9. Add the end caps
+### 9. Add the end caps and feet
 
-Set two on the bottom and two on the top, flush at the ends, front and back. Drive two 1-1/4 in screws into each long rail.
+Leave the holder lying on its front edges. All six pieces are the same. Set each one flush with the front of the holder and the face of the back rails.
+
+- **Top:** one at each end, flush with the end.
+- **Bottom:** one at each end, flush with the end, and one centered under each of the two middle ladders. Their centers are 19-1/8 in and 28-1/2 in from the left end.
+
+Drive two 1-1/4 in screws through each piece into each long rail. The heads of the leg screws must sit flush, or the feet won't lie flat. On the middle feet, set the new screws about 1-1/8 in to each side of the ladder, clear of the leg screws.
 
 ![[bin-holder-step-09.png]]
+
+![[bin-holder-feet.png]]
 
 ## Set up the holder
 
@@ -202,7 +224,9 @@ With a helper, stand the holder up. Sand the edges that hands will touch. Slide 
 
 ### 11. Strap it to a wall or bench
 
-Put the holder where it will stay, with its back to the wall. Strap the top back rail to a wall stud or a heavy bench, following the instructions with the strap kit. Pull the top gently forward to check that it holds. Do this before you load any bins.
+Put the holder where it will stay, with its back to the wall. Check that all four feet touch the floor. If one doesn't, slide a shim under it until it's firm and the holder doesn't rock.
+
+Strap the top back rail to a wall stud or a heavy bench, following the instructions with the strap kit. Pull the top gently forward to check that it holds. Do this before you load any bins.
 
 ## Using the holder
 
@@ -210,7 +234,7 @@ Put the holder where it will stay, with its back to the wall. Strap the top back
 - Pull out one bin at a time, and hold it with both hands. Nothing stops it at the front.
 - Never climb on the holder or hang anything from it.
 - To move it, take the bins out and undo the strap first. Strap it again before you reload it.
-- Check the strap and the runners every so often. Stop using a slot if its runner is loose or bends.
+- Check the strap, the shims and the runners every so often. Stop using a slot if its runner is loose or bends.
 
 ## More views
 

@@ -248,7 +248,7 @@ Mark every base hole, then lift the machines off.
 
 ### 14. Bolt both machines down
 
-Check your marks against the drawing. If one lands on a rail, a screw or a joint between planks, move the machine a little.
+Check your marks against the drawing. Keep bolts more than 3 in from the front edge and 3-3/4 in from the back edge, plus room for the washer. If one lands on a rail, a screw or a joint between planks, move the machine a little.
 
 ![[simple-cart-bolt-map.png]]
 

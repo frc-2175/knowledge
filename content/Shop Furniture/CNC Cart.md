@@ -2,6 +2,8 @@
 title: CNC Cart
 description: Plans for a rolling lumber cart for an Omio X8 CNC router.
 ---
+**Status:** Designed, not yet built
+
 A rolling workbench for an Omio X8 CNC router, built from 2×4s, a 2×10 and two sheets of plywood. It has a shelf for the control box, slots for sheet stock, and casters with feet that wind down to level the cart and stop it rolling.
 
 ![[cnc-cart-finished-right.png]]

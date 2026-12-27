@@ -1,7 +1,7 @@
 ---
 title: Shop Furniture
 ---
-Plans and build instructions for the carts and storage we've built for our shop.
+Plans and build instructions for our shop carts and storage. Each page says whether the design has been built and tested.
 
 ## Plans
 
